@@ -1,0 +1,21 @@
+{
+  "description": "Vue3 / React 双框架深挖实验室：同一数据源、同一业务场景、对照学习",
+  "engines": {
+    "node": ">=20",
+    "npm": ">=10"
+  },
+  "name": "frontend-lab",
+  "private": true,
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev:react": "npm run dev --workspace=react-lab",
+    "dev:vue": "npm run dev --workspace=vue-lab",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "shared/*"
+  ]
+}
