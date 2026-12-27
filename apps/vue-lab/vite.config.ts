@@ -18,6 +18,8 @@ export default defineConfig({
       // @ 指向本应用 src；@lab/mock-api 指向共享 mock（比相对路径 ../../../ 更稳、重构不碎）
       '@': fileURLToPath(new URL('./src', import.meta.url)),
       '@lab/mock-api': mockEntry,
+      // L2/L3 共享纯逻辑（CSS/事件循环/安全/迷你框架/状态机等）
+      '@lab/lab-core': fileURLToPath(new URL('../../shared/lab-core/src/index.ts', import.meta.url)),
     },
   },
   server: {

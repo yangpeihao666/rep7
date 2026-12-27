@@ -63,6 +63,17 @@ const routes: RouteRecordRaw[] = [
     component: () => import('./views/ch08-testing/Ch08Testing.vue'),
     meta: { title: '08 测试' },
   },
+  // ---- L2 进阶（框架无关基本功 + 组件设计/安全）----
+  { path: '/l2-css', name: 'l2-css', component: () => import('./views/l2-css/L2Css.vue'), meta: { title: 'L2 CSS 布局' } },
+  { path: '/l2-browser', name: 'l2-browser', component: () => import('./views/l2-browser/L2Browser.vue'), meta: { title: 'L2 渲染与事件循环' } },
+  { path: '/l2-a11y', name: 'l2-a11y', component: () => import('./views/l2-a11y/L2A11y.vue'), meta: { title: 'L2 无障碍与受控组件' } },
+  { path: '/l2-security', name: 'l2-security', component: () => import('./views/l2-security/L2Security.vue'), meta: { title: 'L2 前端安全' } },
+  // ---- L3 深入/实战（手写原理 + 性能/SSR/状态机）----
+  { path: '/l3-mini-vue', name: 'l3-mini-vue', component: () => import('./views/l3-mini-vue/L3MiniVue.vue'), meta: { title: 'L3 手写迷你 Vue' } },
+  { path: '/l3-mini-react', name: 'l3-mini-react', component: () => import('./views/l3-mini-react/L3MiniReact.vue'), meta: { title: 'L3 迷你 React' } },
+  { path: '/l3-perf', name: 'l3-perf', component: () => import('./views/l3-perf/L3Perf.vue'), meta: { title: 'L3 性能剖析' } },
+  { path: '/l3-ssr', name: 'l3-ssr', component: () => import('./views/l3-ssr/L3Ssr.vue'), meta: { title: 'L3 SSR 与水合' } },
+  { path: '/l3-state-machine', name: 'l3-state-machine', component: () => import('./views/l3-state-machine/L3StateMachine.vue'), meta: { title: 'L3 状态机审批流' } },
   // 兜底 404：pathMatch 通配符必须放最后。
   { path: '/:pathMatch(.*)*', redirect: '/ch01-reactivity' },
 ]

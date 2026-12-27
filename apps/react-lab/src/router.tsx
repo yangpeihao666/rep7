@@ -17,6 +17,16 @@ const Ch05 = lazy(() => import('./pages/ch05-forms'));
 const Ch06 = lazy(() => import('./pages/ch06-performance'));
 const Ch07 = lazy(() => import('./pages/ch07-typescript'));
 const Ch08 = lazy(() => import('./pages/ch08-testing'));
+// L2 进阶 / L3 深入：与 Vue 版同名路由对照，核心逻辑共用 @lab/lab-core
+const L2Css = lazy(() => import('./pages/l2-css'));
+const L2Browser = lazy(() => import('./pages/l2-browser'));
+const L2A11y = lazy(() => import('./pages/l2-a11y'));
+const L2Security = lazy(() => import('./pages/l2-security'));
+const L3MiniVue = lazy(() => import('./pages/l3-mini-vue'));
+const L3MiniReact = lazy(() => import('./pages/l3-mini-react'));
+const L3Perf = lazy(() => import('./pages/l3-perf'));
+const L3Ssr = lazy(() => import('./pages/l3-ssr'));
+const L3StateMachine = lazy(() => import('./pages/l3-state-machine'));
 
 const wrap = (node: ReactNode) => <Suspense fallback={<p className="hint">章节加载中…</p>}>{node}</Suspense>;
 
@@ -48,6 +58,15 @@ export const router = createBrowserRouter([
       { path: 'ch06-performance', element: wrap(<Ch06 />) },
       { path: 'ch07-typescript', element: wrap(<Ch07 />) },
       { path: 'ch08-testing', element: wrap(<Ch08 />) },
+      { path: 'l2-css', element: wrap(<L2Css />) },
+      { path: 'l2-browser', element: wrap(<L2Browser />) },
+      { path: 'l2-a11y', element: wrap(<L2A11y />) },
+      { path: 'l2-security', element: wrap(<L2Security />) },
+      { path: 'l3-mini-vue', element: wrap(<L3MiniVue />) },
+      { path: 'l3-mini-react', element: wrap(<L3MiniReact />) },
+      { path: 'l3-perf', element: wrap(<L3Perf />) },
+      { path: 'l3-ssr', element: wrap(<L3Ssr />) },
+      { path: 'l3-state-machine', element: wrap(<L3StateMachine />) },
       { path: '*', element: <p className="hint">页面不存在（404）</p> },
     ],
   },

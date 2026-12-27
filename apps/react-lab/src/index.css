@@ -47,3 +47,6 @@ code { background: #eef1f6; padding: 1px 5px; border-radius: 4px; font-size: 13p
 .virtual-row { position: absolute; left: 0; right: 0; display: flex; justify-content: space-between; padding: 0 14px; align-items: center; border-bottom: 1px solid #f1f5f9; font-size: 13px; }
 .render-tag { font-size: 12px; color: #b45309; background: #fffbeb; border: 1px solid #fde68a; padding: 1px 7px; border-radius: 999px; }
 .field-error { color: #b91c1c; font-size: 12px; }
+
+.nav-level { font-size: 11px; letter-spacing: .08em; color: #64748b; margin: 14px 6px 4px; }
+.sidebar { overflow-y: auto; max-height: 100vh; position: sticky; top: 0; }

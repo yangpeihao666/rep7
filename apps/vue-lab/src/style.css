@@ -70,3 +70,6 @@ tbody tr.clickable:hover { background: #f2f8f5; }
 
 .virtual-viewport { height: 360px; overflow-y: auto; border: 1px solid var(--line); border-radius: 8px; position: relative; background: #fff; }
 .virtual-row { position: absolute; left: 0; right: 0; display: flex; gap: 16px; padding: 0 12px; align-items: center; border-bottom: 1px solid #f0f2f5; font-size: 14px; background: #fff; }
+
+.nav-level { font-size: 11px; letter-spacing: .08em; color: #7c8699; margin: 14px 6px 4px; }
+.sidebar { overflow-y: auto; }

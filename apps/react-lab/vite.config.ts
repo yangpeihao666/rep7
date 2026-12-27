@@ -15,6 +15,7 @@ export default defineConfig({
   resolve: {
     alias: {
       '@lab/mock-api': existsSync(sharedMock) ? sharedMock : fallbackMock,
+      '@lab/lab-core': resolve(__dirname, '../../shared/lab-core/src/index.ts'),
     },
   },
   server: {
